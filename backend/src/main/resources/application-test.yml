@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: incident-platform-test
+
+logging:
+  level:
+    root: WARN
+    com.incidentplatform: INFO
