@@ -14,7 +14,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/system")
-@Tag(name = "System", description = "Platform status and metadata")
+@Tag(name = "SystemInfo", description = "Platform status and metadata")
 public class SystemInfoController {
 
     private final String applicationName;
